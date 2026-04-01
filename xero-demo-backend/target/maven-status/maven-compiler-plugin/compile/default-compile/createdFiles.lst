@@ -1,0 +1,7 @@
+com\demo\xerodemo\config\CorsConfig.class
+com\demo\xerodemo\XeroDemoBackendApplication.class
+com\demo\xerodemo\controller\XeroController.class
+com\demo\xerodemo\config\XeroConfig.class
+com\demo\xerodemo\service\XeroService.class
+com\demo\xerodemo\controller\AuthController.class
+com\demo\xerodemo\model\TokenResponse.class
